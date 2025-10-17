@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIGE 2025+ - Gestión Integral de Eventos</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Una super appweb para la gestión integral del ciclo de vida de eventos, impulsando la personalización, la inmersión tecnológica y la sostenibilidad.">
+    <meta name="keywords" content="SIGE 2025+, event management, festival app, gestión de eventos, RELATOR 69, immersive technology, event sustainability">
+    <meta name="author" content="SIGE 2025+ - Gestión Integral de Eventos">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=DM+Sans:opsz@9..40&family=Orbitron:wght@400;700&family=Roboto+Mono&family=Playfair+Display:wght@700&family=Lora&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      // Configure Tailwind to use CSS variables for theming
+      // The actual variable values will be set by the ThemeProvider in React
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'theme-bg-light': 'var(--theme-bg-light)',
+              'theme-bg-dark': 'var(--theme-bg-dark)',
+              'theme-accent': 'var(--theme-accent)',
+              'theme-secondary': 'var(--theme-secondary)',
+              'theme-text-light': 'var(--theme-text-light)',
+              'theme-text-dark': 'var(--theme-text-dark)',
+            },
+            fontFamily: {
+              'display': 'var(--font-display)',
+              'body': 'var(--font-body)',
+            },
+            boxShadow: {
+              'retro': 'var(--shadow-retro)',
+            },
+            borderColor: {
+                'theme-text-dark': 'var(--theme-text-dark)',
+                'theme-accent': 'var(--theme-accent)',
+            },
+          }
+        }
+      }
+    </script>
+    <script type="importmap">
+    {
+      "imports": {
+        "react/": "https://aistudiocdn.com/react@^19.2.0/",
+        "react": "https://aistudiocdn.com/react@^19.2.0",
+        "@google/genai": "https://aistudiocdn.com/@google/genai@^1.24.0",
+        "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+      }
+    }
+    </script>
+    <style>
+        /* This is needed for the hero section animations */
+        @keyframes fade-in-down {
+            0% {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes fade-in-up {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .animate-fade-in-down {
+            animation: fade-in-down 1s ease-out forwards;
+        }
+        .animate-fade-in-up {
+            animation: fade-in-up 1s ease-out 0.5s forwards;
+        }
+        body {
+            font-family: var(--font-body);
+            background-color: var(--theme-bg-dark);
+        }
+
+        /* Utility to hide scrollbars */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none; /* for Chrome, Safari, and Opera */
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* for IE and Edge */
+            scrollbar-width: none;  /* for Firefox */
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
